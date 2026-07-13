@@ -7,7 +7,7 @@ This is a step-by-step presentation script and outline for your 3-minute hackath
 ## Video Outline & Spoken Script
 
 ### 🎬 Part 1: Intro & The Problem (0:00 - 0:45)
-**Visual**: Show your IDE with `dnd-dm.md` open, or show the project banner.
+**Visual**: Show your IDE with `dnd-dm-assistant.md` open, or show the project banner.
 **What to Say**:
 > "Hi everyone, I'm presenting **Campaign Vault**, a decentralized D&D Dungeon Master Assistant powered by Walrus Memory. 
 > 
@@ -18,7 +18,7 @@ This is a step-by-step presentation script and outline for your 3-minute hackath
 ---
 
 ### ⚙️ Part 2: The Core Prompt & Architecture (0:45 - 1:30)
-**Visual**: Scroll through the `dnd-dm.md` prompt guidelines and show `src/seed.ts` namespace.
+**Visual**: Scroll through the `dnd-dm-assistant.md` prompt guidelines and show `src/seed.ts` namespace.
 **What to Say**:
 > "Here is our setup. We configure the agent with a custom system prompt that targets the `dnd-campaign-vault` namespace. 
 > 
